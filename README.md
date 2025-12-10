@@ -63,7 +63,7 @@ Across all three workshops, I created **weekly video insights, summaries, and re
 ### **📱 Platforms & Tools**
 - **CapCut** — for editing footage, adding motion graphics, timing clips, and creating narrative flow  
 - **Canva** — for designing cohesive visual layouts, text overlays, and branded workshop assets  
-- Videos were uploaded to the **participant access platform**, ensuring accessibility and continuity between workshops.
+- Videos were uploaded to the **workshop's instagram and facebook pages**, ensuring accessibility and continuity between workshops.
 
 ### **🤝 Collaboration**
 - Worked closely with the research lead, who provided raw content and primary insights  
@@ -79,8 +79,4 @@ Across all three workshops, I created **weekly video insights, summaries, and re
 - Zoom / In-person workshop recording materials  
 - Google Drive & shared folders for research coordination  
 - Docs, whiteboards, mapping tools for participatory exercises (from research team)
-
----
-
-## 📂 **Repository Contents**
 
